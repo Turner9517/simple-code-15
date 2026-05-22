@@ -1,0 +1,10 @@
+mylist1=["10","12","14","16"]
+mylist2=["18","20"]
+mylist3=mylist1+mylist2
+print(mylist3)
+tuple=("22","24")
+print(tuple)
+newtup=list(tuple)
+mylist4=mylist3+newtup
+print(mylist4)
+print(mylist4.index("24"))
